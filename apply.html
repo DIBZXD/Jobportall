@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply for a Job | Job Portal System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Job Portal System</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="apply.html">Apply</a>
+      <a href="employers.html">Employers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="content">
+    <h2>Job Application Form</h2>
+
+    <form class="form-box">
+      <label>Full Name:</label>
+      <input type="text" placeholder="Enter your full name" required>
+
+      <label>Email Address:</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Phone Number:</label>
+      <input type="text" placeholder="Enter your phone number" required>
+
+      <label>Position Applying For:</label>
+      <select required>
+        <option value="">-- Select Job --</option>
+        <option>Frontend Developer</option>
+        <option>Data Analyst</option>
+        <option>Software Engineer</option>
+      </select>
+
+      <label>Upload Resume:</label>
+      <input type="file" accept=".pdf,.doc,.docx" required>
+
+      <button type="submit" class="btn">Submit Application</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Job Portal System | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
